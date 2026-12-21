@@ -200,11 +200,11 @@ abbrev tesla:MagneticFluxDensity := StandardUnit _
 abbrev c : Speed := 299792458 • StandardUnit _ -- speed of light in vacuum
 noncomputable abbrev h : Scalar (energy_unit + time_unit) := (6.62607015 * (10:ℝ)^(-34:ℤ)) • StandardUnit _ -- Planck's constant
 noncomputable abbrev e : Charge := (1.602176634 * (10:ℝ)^(-19:ℤ)) • StandardUnit _ -- elementary charge
-noncomputable abbrev ε₀ : Capacitance := (8.854187817 * (10:ℝ)^(-12:ℤ)) • StandardUnit _ -- vacuum permittivity
-noncomputable abbrev μ₀ : Inductance := (4 * Real.pi * (10:ℝ)^(-7:ℤ)) • StandardUnit _ -- vacuum permeability
+noncomputable abbrev ε₀ : Scalar (capacitance_unit - length_unit) := (8.854187817 * (10:ℝ)^(-12:ℤ)) • StandardUnit _ -- vacuum permittivity
+noncomputable abbrev μ₀ : Scalar (inductance_unit - length_unit) := (4 * Real.pi * (10:ℝ)^(-7:ℤ)) • StandardUnit _ -- vacuum permeability
 noncomputable abbrev g : Acceleration := (9.80665:ℝ) • StandardUnit _ -- standard acceleration of gravity
-noncomputable abbrev k : Scalar (energy_unit + temperature_unit) := (1.380649 * (10:ℝ)^(-23:ℤ)) • StandardUnit _ -- Boltzmann constant
-noncomputable abbrev N_A : Amount := (6.02214076 * (10:ℝ)^(23:ℤ)) • StandardUnit _ -- Avogadro's number
+noncomputable abbrev k : Scalar (energy_unit - temperature_unit) := (1.380649 * (10:ℝ)^(-23:ℤ)) • StandardUnit _ -- Boltzmann constant
+noncomputable abbrev N_A : Scalar (-amount_unit) := (6.02214076 * (10:ℝ)^(23:ℤ)) • StandardUnit _ -- Avogadro constant
 
 
 

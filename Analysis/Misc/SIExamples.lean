@@ -18,6 +18,12 @@ variable (m:Mass) (v:Speed) (F:Force) (p:Momentum) (E:Energy) (h:Length) (t:Time
 -- #check E = m * c**3  -- fails to typecheck
 -- #check m + v -- fails to typecheck
 
+-- The Boltzmann and Avogadro constants have the dimensions of their SI units (J/K and 1/mol).
+variable (T:Temperature) (n:Amount)
+
+#check E = k * T
+#check (N_A * n : Scalar 0)
+
 example (hv : v = 60 • kilo meter / hour) : (StandardUnit _).in v = 50/(3:ℝ) := by
   simp [hour, minute, kilo, meter, second, hv]
   norm_num
